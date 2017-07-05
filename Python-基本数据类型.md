@@ -24,6 +24,14 @@ int + int = int
 
 int + float = float
 
+使用round函数来返回小数点位数
+
+t = 1/3 => 0.33333
+
+t = round(t , 2)
+
+print(t); => 0.33
+
 # String
 
 # List

@@ -40,6 +40,7 @@ print(t); => 0.33
 
 一是单引号： 'aaaaa'
 
-单引号包含的字符串中    fasfasdf
+单引号包含的字符串中包含单引号，则需要转义
+`'aaaaa\'aaaa'`
 
 # List

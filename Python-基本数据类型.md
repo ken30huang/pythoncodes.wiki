@@ -65,11 +65,30 @@ print(t); => 0.33
 使用 `"""...""" or '''...'''` 包含起来
 
 examplate:
-`print("""\
+
+print("""\
+
 Usage: thingy [OPTIONS]
+
      -h                        Display this usage message
+
      -H hostname               Hostname to connect to
-""")`
+
+""")
+
 -------------------
 
+----- 重复输出某个字符串 ----
+
+"hello" * 3 => 'hellohellohello'
+
+---------------
+
+---- 字符串的连接 ----------
+
+连接两个字符串，用 + 运算符
+
+'a'+'n' => 'an'
+
+--------------------------
 # List
